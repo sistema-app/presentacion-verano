@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Curso de Verano 2026 | Presentación</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:#071226;
+color:white;
+overflow-x:hidden;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+z-index:-2;
+}
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at top,#5d8cff55,transparent 60%),
+radial-gradient(circle at bottom,#ff00cc22,transparent 50%),
+linear-gradient(180deg,#05111f,#08162d,#071220);
+z-index:-1;
+}
+
+section{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:60px 8%;
+}
+
+.card{
+max-width:1100px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.15);
+border-radius:35px;
+padding:50px;
+box-shadow:0 20px 60px rgba(0,0,0,.4);
+animation:fadeUp 1s;
+}
+
+h1,h2{
+font-family:Fredoka,cursive;
+}
+
+h1{
+font-size:4rem;
+margin-bottom:20px;
+background:linear-gradient(90deg,#6cf,#7cff9d,#ffd54f);
+background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+h2{
+font-size:2.5rem;
+margin-bottom:25px;
+}
+
+p{
+font-size:1.2rem;
+line-height:1.8;
+margin:18px 0;
+}
+
+.hero{
+text-align:center;
+}
+
+.hero .emoji{
+font-size:80px;
+animation:float 3s ease-in-out infinite;
+}
+
+.badge{
+display:inline-block;
+margin-top:20px;
+padding:12px 24px;
+background:#00bfff;
+border-radius:50px;
+font-weight:bold;
+font-size:1.2rem;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.item{
+background:rgba(255,255,255,.09);
+padding:25px;
+border-radius:20px;
+transition:.4s;
+cursor:pointer;
+}
+
+.item:hover{
+transform:translateY(-10px) scale(1.04);
+background:#29b6f6;
+}
+
+.item span{
+font-size:45px;
+display:block;
+margin-bottom:10px;
+}
+
+.example{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+margin-top:30px;
+}
+
+.good,.bad{
+padding:30px;
+border-radius:25px;
+font-size:1.1rem;
+}
+
+.bad{
+background:#ff4f6d;
+}
+
+.good{
+background:#2ecc71;
+}
+
+.quote{
+margin:30px auto;
+padding:25px;
+background:#ffffff11;
+border-left:8px solid gold;
+border-radius:18px;
+font-size:1.3rem;
+}
+
+.pizza{
+font-size:120px;
+animation:spin 10s linear infinite;
+text-align:center;
+}
+
+nav{
+position:fixed;
+top:20px;
+right:20px;
+display:flex;
+gap:12px;
+z-index:999;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+padding:12px 18px;
+border-radius:30px;
+background:#ffffff15;
+backdrop-filter:blur(12px);
+transition:.3s;
+}
+
+nav a:hover{
+background:#00bfff;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(60px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes float{
+50%{
+transform:translateY(-18px);
+}
+}
+
+@keyframes spin{
+to{
+transform:rotate(360deg);
+}
+}
+
+@media(max-width:800px){
+
+h1{
+font-size:2.7rem;
+}
+
+h2{
+font-size:2rem;
+}
+
+.example{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="#inicio">🏠</a>
+<a href="#vibe">🤖</a>
+<a href="#pizza">🍕</a>
+<a href="#prompt">✨</a>
+<a href="#ejemplo">🚀</a>
+</nav>
+
+<section id="inicio">
+
+<div class="card hero">
+
+<div class="emoji">🚀🤖✨</div>
+
+<h1>Curso de Verano 2026</h1>
+
+<div class="badge">
+👦👧 07 a 10 años
+</div>
+
+<p style="margin-top:35px;font-size:1.4rem;">
+¡Bienvenidos al mundo donde las ideas se convierten en juegos, cuentos, dibujos y muchísimas aventuras usando Inteligencia Artificial!
+</p>
+
+</div>
+
+</section>
+
+<section id="vibe">
+
+<div class="card">
+
+<h2>🤖 ¿Qué es el Vibe Coding?</h2>
+
+<p>
+Imaginen que tienen un robot muy inteligente que puede hacer dibujos 🎨,
+juegos 🎮, cuentos 📖 o programas de computadora 💻.
+</p>
+
+<p>
+Ese robot no sabe lo que ustedes quieren...
+¡hasta que se lo explican!
+</p>
+
+<p>
+En lugar de escribir código complicado,
+pueden usar palabras normales.
+</p>
+
+<div class="quote">
+✨ Eso se llama <b>Vibe Coding</b>.
+</div>
+
+<p>
+Es como decirle a un ayudante:
+</p>
+
+<div class="quote">
+🐱 "Hazme un juego donde un gato tenga que atrapar peces."
+</div>
+
+<div class="quote">
+🦖 "Crea un dibujo de un dinosaurio astronauta."
+</div>
+
+<p>
+Mientras mejor expliquen su idea...
+⭐ ¡mejor será el resultado!
+</p>
+
+</div>
+
+</section>
+
+<section id="pizza">
+
+<div class="card">
+
+<h2>🍕 La IA es como un cocinero</h2>
+
+<div class="pizza">🍕</div>
+
+<p>
+Si llegas a una pizzería y dices:
+</p>
+
+<div class="quote">
+🍕 "Quiero una pizza."
+</div>
+
+<p>
+El cocinero no sabe:
+</p>
+
+<ul style="margin-left:30px;font-size:1.2rem;line-height:2;">
+<li>🍕 ¿Grande o pequeña?</li>
+<li>🧀 ¿De queso o pepperoni?</li>
+<li>🍍 ¿Con piña?</li>
+<li>🥖 ¿Gruesa o delgada?</li>
+</ul>
+
+<p style="margin-top:25px;">
+Pero si dices:
+</p>
+
+<div class="quote">
+🍕 Quiero una pizza grande de queso con champiñones.
+</div>
+
+<p>
+Entonces el cocinero sabe exactamente qué preparar.
+</p>
+
+<h2 style="margin-top:40px;">
+🤖 Con la IA pasa exactamente lo mismo.
+</h2>
+
+</div>
+
+</section>
+
+<section id="prompt">
+
+<div class="card">
+
+<h2>✨ ¿Qué es un Prompt?</h2>
+
+<p>
+Un <b>prompt</b> es la instrucción que le damos a la Inteligencia Artificial.
+</p>
+
+<p>
+Es como darle una misión. 🎯
+</p>
+
+<h2 style="margin-top:40px;">🥇 Los 5 ingredientes de un buen Prompt</h2>
+
+<div class="grid">
+
+<div class="item">
+<span>🥇</span>
+<b>Di qué quieres</b>
+<br><br>
+"Haz un cuento."
+</div>
+
+<div class="item">
+<span>🥈</span>
+<b>Da detalles</b>
+<br><br>
+"...sobre un dragón amable."
+</div>
+
+<div class="item">
+<span>🥉</span>
+<b>¿Para quién?</b>
+<br><br>
+"...para niños de 8 años."
+</div>
+
+<div class="item">
+<span>🏅</span>
+<b>¿Cómo lo quieres?</b>
+<br><br>
+"...que sea divertido."
+</div>
+
+<div class="item">
+<span>⭐</span>
+<b>Pon límites</b>
+<br><br>
+"...menos de 200 palabras."
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="ejemplo">
+
+<div class="card">
+
+<h2>🚀 Ejemplo</h2>
+
+<div class="example">
+
+<div class="bad">
+
+<h2>❌ Prompt Malo</h2>
+
+<p>
+"Escribe un cuento que me guste."
+</p>
+
+<p>
+😵 La IA no sabe qué hacer, no sabe que elementos te gustaría que existieran.
+</p>
+
+</div>
+
+<div class="good">
+
+<h2>✅ Prompt Bueno</h2>
+
+<p>
+🐶🚀
+Escribe un cuento corto sobre un perro astronauta para niños de 7 a 10 años.
+Que sea divertido y tenga un final feliz.
+</p>
+
+<p>
+🎉 ¡Ahora la IA entiende perfectamente la misión!
+</p>
+
+</div>
+
+</div>
+
+<h2 style="text-align:center;margin-top:60px;font-size:3rem;">
+🌟 ¡Las mejores ideas empiezan con un gran Prompt! 🌟
+</h2>
+
+</div>
+
+</section>
+
+<script type="module">
+
+import * as THREE from "https://unpkg.com/three@0.180.0/build/three.module.js";
+
+const scene=new THREE.Scene();
+
+const camera=new THREE.PerspectiveCamera(
+75,
+window.innerWidth/window.innerHeight,
+0.1,
+1000
+);
+
+const renderer=new THREE.WebGLRenderer({
+alpha:true,
+antialias:true
+});
+
+renderer.setSize(window.innerWidth,window.innerHeight);
+
+document.body.appendChild(renderer.domElement);
+
+const geometry=new THREE.IcosahedronGeometry(2,1);
+
+const material=new THREE.MeshStandardMaterial({
+
+color:0x44ccff,
+wireframe:true
+
+});
+
+const mesh=new THREE.Mesh(
+geometry,
+material
+);
+
+scene.add(mesh);
+
+const light=new THREE.PointLight(0xffffff,3);
+
+light.position.set(10,10,10);
+
+scene.add(light);
+
+camera.position.z=5;
+
+function animate(){
+
+requestAnimationFrame(animate);
+
+mesh.rotation.x+=0.003;
+
+mesh.rotation.y+=0.005;
+
+renderer.render(scene,camera);
+
+}
+
+animate();
+
+window.addEventListener("resize",()=>{
+
+camera.aspect=window.innerWidth/window.innerHeight;
+
+camera.updateProjectionMatrix();
+
+renderer.setSize(window.innerWidth,window.innerHeight);
+
+});
+
+window.addEventListener("mousemove",(e)=>{
+
+mesh.rotation.y=e.clientX*0.002;
+
+mesh.rotation.x=e.clientY*0.002;
+
+});
+
+</script>
+
+</body>
+</html>
